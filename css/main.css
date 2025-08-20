@@ -1,0 +1,121 @@
+/* Archivo: css/main.css
+   Descripción: Aquí puedes agregar estilos personalizados para el proyecto Skillsoft Clone.
+   - Usa esta hoja para sobreescribir o complementar estilos de Tailwind.
+   - Organiza los estilos por secciones o componentes si el proyecto crece.
+   - Puedes importar otros CSS si es necesario usando @import.
+*/
+
+/* Ejemplo de clase personalizada:
+.hero-title {
+    font-size: 3rem;
+    color: #2C3E50;
+}
+*/ 
+
+
+.container-header-one {
+    width: 100%;
+    max-width: 100vw;
+    height: 500px;
+    margin: auto 0;
+    position: relative;
+    overflow: hidden;
+    background: #2C3E50;
+}
+
+.container-header-one ul {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    width: 400%; /* 4 imágenes (3 originales + 1 clonada) */
+    height: 100%;
+    transition: margin-left 0.5s ease-in-out;
+}
+
+.container-header-one li {
+        width: 25%; /* 4 imágenes ahora */
+}
+
+.container-header-one p {
+	color: red;
+    position: absolute;
+    top: 57%;
+    left: 50%;
+    z-index: 2;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.slider-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slider-title {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    width: 100%;
+    z-index: 2;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-shadow: 0 2px 16px rgba(0,0,0,0.7);
+    pointer-events: none;
+}
+
+.slider-desc,
+.container-header-one button {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.slider-controls .prevBtn {
+    left: -900px;
+    top: -220px;
+    
+}
+
+.slider-controls .nextBtn {
+    top: -220px;
+    position: relative;
+    left: 930px;
+    
+}
+
+.slider-desc {
+    top: 65%;
+}
+
+.container-header-one button {
+    top: 70%;
+}
+
+/* Fondo oscuro para mejorar la legibilidad del texto */
+.container-header-one::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(44,62,80,0.35);
+    z-index: 1;
+}
+
+/* Estilos para los indicadores del carrusel */
+.indicator {
+    transition: all 0.3s ease;
+}
+
+.indicator.active {
+    background-color: white;
+    transform: scale(1.2);
+}
+
+.indicator:hover {
+    background-color: white;
+    transform: scale(1.1);
+}
